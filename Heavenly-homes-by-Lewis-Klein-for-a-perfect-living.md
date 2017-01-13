@@ -17,4 +17,4 @@ Gone are the days when owning a home was a tough task. For many, it may still se
 
 Author:
 
-The writer is an expert in the field of [http://lewisklein.com/](Manufactured Homes Michigan) with focus on [http://lewisklein.com/communities/manufactured-housing/charlevoix-estates/](Charlivoix Mi Homes For Sale).
+The writer is an expert in the field of [Manufactured Homes Michigan](http://lewisklein.com/) with focus on [Charlivoix Mi Homes For Sale](http://lewisklein.com/communities/manufactured-housing/charlevoix-estates/).
